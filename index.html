@@ -1,0 +1,401 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<meta name="description" content="12 free AI offers that are actually live right now — verified on provider pages, catches included, no repost gate.">
+<link rel="icon" href="data:,">
+<title>Free AI Offers — No Repost Gate</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800;900&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#e9edf0; --card:#ffffff; --ink:#101418; --muted:#5b6570; --line:#d5dbe0;
+    --accent:#e63e00; --accent-ink:#ffffff; --lime:#dff2a3; --lime-ink:#2f4300;
+    --amber:#ffe1a8; --amber-ink:#5c3a00; --red:#ffd9cc; --red-ink:#7a1e00;
+    --chip:#ffffff; --shadow:0 1px 0 rgba(16,20,24,.06),0 12px 32px -18px rgba(16,20,24,.35);
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#0b0d10; --card:#15181d; --ink:#f2f4f7; --muted:#9aa5b1; --line:#262c34;
+      --accent:#ff5a1f; --lime:#2e3d12; --lime-ink:#cdea8a;
+      --amber:#3d2c08; --amber-ink:#ffd27a; --red:#3d1a0c; --red-ink:#ffb59a;
+      --chip:#15181d; --shadow:none;
+    }
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;background:var(--bg);color:var(--ink);
+    font-family:"Archivo",system-ui,-apple-system,sans-serif;
+    -webkit-font-smoothing:antialiased;
+    padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px));
+  }
+  a{color:inherit}
+  .wrap{max-width:1120px;margin:0 auto;padding:0 18px 56px}
+
+  /* ---------- Hero ---------- */
+  .hero{padding:44px 0 26px}
+  .kicker{
+    display:inline-flex;align-items:center;gap:8px;
+    font-family:"IBM Plex Mono",monospace;font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;
+    background:var(--ink);color:var(--bg);padding:7px 12px;border-radius:999px;
+  }
+  .kicker .dot{width:8px;height:8px;border-radius:50%;background:#7ee787;flex:none}
+  h1{
+    margin:20px 0 0;font-size:clamp(44px,9vw,92px);line-height:.95;font-weight:900;letter-spacing:-.03em;
+  }
+  h1 .strike{position:relative;white-space:nowrap}
+  h1 .strike::after{
+    content:"";position:absolute;left:-2px;right:-2px;top:54%;height:.09em;background:var(--accent);
+    transform:rotate(-2deg);border-radius:4px;
+  }
+  .lede{margin:18px 0 0;font-size:clamp(17px,2.6vw,21px);line-height:1.45;font-weight:500;max-width:640px}
+  .lede strong{font-weight:800}
+  .hero-meta{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+  .hero-meta span{
+    font-family:"IBM Plex Mono",monospace;font-size:12.5px;font-weight:600;
+    border:1.5px solid var(--line);background:var(--card);border-radius:999px;padding:8px 13px;
+  }
+  .hero-meta .hot{border-color:var(--accent);color:var(--accent)}
+  .jump{
+    display:inline-flex;align-items:center;gap:8px;margin-top:26px;min-height:48px;
+    background:var(--accent);color:var(--accent-ink);text-decoration:none;font-weight:800;font-size:16px;
+    padding:13px 22px;border-radius:14px;
+  }
+  .jump:active{transform:translateY(1px)}
+
+  /* ---------- Filters ---------- */
+  .filters{
+    position:sticky;top:0;z-index:10;background:var(--bg);
+    padding:14px 0 12px;margin:8px -18px 0;padding-left:18px;padding-right:18px;
+    border-bottom:1px solid var(--line);
+  }
+  .filters-row{display:flex;flex-wrap:wrap;gap:8px;max-width:1120px;margin:0 auto}
+  .chip{
+    appearance:none;border:1.5px solid var(--line);background:var(--chip);color:var(--ink);
+    font:inherit;font-size:14px;font-weight:700;padding:10px 16px;border-radius:999px;cursor:pointer;min-height:44px;
+  }
+  .chip[aria-pressed="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+  .count{font-family:"IBM Plex Mono",monospace;font-size:12.5px;color:var(--muted);align-self:center;margin-left:2px}
+
+  /* ---------- Cards ---------- */
+  .grid{display:grid;grid-template-columns:1fr;gap:14px;margin-top:20px}
+  @media(min-width:720px){.grid{grid-template-columns:1fr 1fr}}
+  @media(min-width:1020px){.grid{grid-template-columns:1fr 1fr 1fr}}
+  .card{
+    background:var(--card);border:1px solid var(--line);border-radius:20px;box-shadow:var(--shadow);
+    padding:20px;display:flex;flex-direction:column;gap:12px;
+  }
+  .card[hidden]{display:none}
+  .card-top{display:flex;align-items:flex-start;justify-content:space-between;gap:10px}
+  .num{font-family:"IBM Plex Mono",monospace;font-size:13px;font-weight:600;color:var(--muted)}
+  .deadline{
+    font-family:"IBM Plex Mono",monospace;font-size:11.5px;font-weight:600;letter-spacing:.02em;
+    padding:6px 10px;border-radius:999px;text-align:right;flex:none;
+  }
+  .deadline.soon{background:var(--red);color:var(--red-ink)}
+  .deadline.mid{background:var(--amber);color:var(--amber-ink)}
+  .deadline.open{background:var(--lime);color:var(--lime-ink)}
+  .provider{font-size:13px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--accent)}
+  .card h2{margin:2px 0 0;font-size:23px;line-height:1.15;font-weight:800;letter-spacing:-.015em}
+  .get{margin:0;font-size:15.5px;line-height:1.5;font-weight:500}
+  .who{margin:0;font-size:14px;line-height:1.5;color:var(--muted)}
+  .who b{color:var(--ink);font-weight:700}
+  .tags{display:flex;flex-wrap:wrap;gap:6px}
+  .tag{
+    font-family:"IBM Plex Mono",monospace;font-size:11.5px;font-weight:600;
+    border:1px solid var(--line);border-radius:999px;padding:5px 9px;color:var(--muted);
+  }
+  .tag.good{background:var(--lime);color:var(--lime-ink);border-color:transparent}
+  .catch{
+    margin:0;font-size:14px;line-height:1.5;border-top:1px dashed var(--line);padding-top:12px;
+  }
+  .catch b{
+    display:block;font-family:"IBM Plex Mono",monospace;font-size:11px;font-weight:600;
+    letter-spacing:.1em;text-transform:uppercase;color:var(--accent);margin-bottom:3px;
+  }
+  .code-row{display:flex;gap:8px;align-items:stretch}
+  .code{
+    flex:1;display:flex;align-items:center;justify-content:center;
+    font-family:"IBM Plex Mono",monospace;font-size:15px;font-weight:600;letter-spacing:.06em;
+    border:1.5px dashed var(--line);border-radius:12px;padding:10px;min-height:48px;
+  }
+  .copy{
+    appearance:none;border:1.5px solid var(--line);background:transparent;color:var(--ink);
+    font:inherit;font-size:14px;font-weight:700;padding:10px 16px;border-radius:12px;cursor:pointer;min-height:48px;min-width:76px;
+  }
+  .claim{
+    margin-top:auto;display:flex;align-items:center;justify-content:center;gap:8px;
+    background:var(--ink);color:var(--bg);text-decoration:none;
+    font-size:16px;font-weight:800;padding:15px 18px;border-radius:14px;min-height:52px;
+  }
+  .claim:hover{background:var(--accent);color:var(--accent-ink)}
+  .claim:active{transform:translateY(1px)}
+  .claim .arrow{font-weight:800}
+  .empty{display:none;text-align:center;color:var(--muted);font-weight:600;padding:44px 0 8px;font-size:16px}
+  .empty.show{display:block}
+
+  /* ---------- Extras ---------- */
+  .extras{margin-top:52px}
+  .extras h2{font-size:clamp(26px,4.5vw,36px);font-weight:900;letter-spacing:-.02em;margin:0}
+  .extras p.sub{color:var(--muted);font-size:15.5px;line-height:1.5;margin:8px 0 18px;max-width:560px}
+  .extra-list{display:flex;flex-direction:column;gap:10px}
+  .extra{
+    display:flex;align-items:center;gap:14px;text-decoration:none;
+    background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px 18px;min-height:64px;
+  }
+  .extra:active{transform:translateY(1px)}
+  .extra .body{flex:1;min-width:0}
+  .extra .name{font-weight:800;font-size:16.5px}
+  .extra .desc{color:var(--muted);font-size:14px;line-height:1.45;margin-top:2px}
+  .extra .go{font-size:20px;font-weight:800;color:var(--accent);flex:none}
+
+  /* ---------- Footer ---------- */
+  footer{margin-top:56px;border-top:1px solid var(--line);padding-top:22px;color:var(--muted);font-size:14px;line-height:1.6}
+  footer .big{color:var(--ink);font-weight:800;font-size:17px;line-height:1.4}
+  footer p{margin:8px 0 0;max-width:640px}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header class="hero">
+    <span class="kicker"><span class="dot"></span> Verified Dec 29, 2026 · Provider pages</span>
+    <h1>No <span class="strike">repost gate.</span><br>12 free AI offers,<br>actually live.</h1>
+    <p class="lede">Every offer checked on the provider&rsquo;s own page, with the <strong>deadline, eligibility, card requirement and the catch</strong> nobody lists. One click each. Nothing to unlock.</p>
+    <div class="hero-meta">
+      <span class="hot">Half of these die in the next 5 days</span>
+      <span>Sorted by deadline</span>
+      <span>Student offers take longest to verify — start there</span>
+    </div>
+    <a class="jump" href="#offers">See the offers <span aria-hidden="true">↓</span></a>
+  </header>
+
+  <div class="filters" id="offers">
+    <div class="filters-row" role="group" aria-label="Filter offers">
+      <button class="chip" data-filter="all" aria-pressed="true">All 12</button>
+      <button class="chip" data-filter="nocard" aria-pressed="false">No card</button>
+      <button class="chip" data-filter="student" aria-pressed="false">Students</button>
+      <button class="chip" data-filter="soon" aria-pressed="false">Ends by Jan 2</button>
+      <button class="chip" data-filter="paid" aria-pressed="false">Paid plan needed</button>
+      <span class="count" id="count" aria-live="polite"></span>
+    </div>
+  </div>
+
+  <main class="grid" id="grid">
+
+    <article class="card" data-tags="student soon" data-deadline="2026-12-31">
+      <div class="card-top"><span class="num">01</span><span class="deadline soon">Claim by Dec 31</span></div>
+      <div><div class="provider">Google AI</div><h2>Free year for students</h2></div>
+      <p class="get">12 months free — Google AI Pro in the US, Google AI Plus in 140+ other countries.</p>
+      <p class="who"><b>Who:</b> students 18+ at higher-education institutions, SheerID check (can take days), personal Google account.</p>
+      <div class="tags"><span class="tag">Card required</span><span class="tag">Students</span></div>
+      <p class="catch"><b>The catch</b>Auto-renews at full price after the year unless cancelled. No YouTube Premium in the free Pro trial.</p>
+      <a class="claim" href="https://one.google.com/ai-student" target="_blank" rel="noopener">Claim on Google <span class="arrow">→</span></a>
+    </article>
+
+    <article class="card" data-tags="nocard soon" data-deadline="2026-12-31">
+      <div class="card-top"><span class="num">02</span><span class="deadline soon">Sign up by Dec 31</span></div>
+      <div><div class="provider">Replit</div><h2>2 months of Pro, free</h2></div>
+      <p class="get">2 months of Pro (normally $100/month) from email verification.</p>
+      <p class="who"><b>Who:</b> new sign-ups with a business email at an eligible company domain. Personal emails and existing subscribers excluded.</p>
+      <div class="tags"><span class="tag good">No card</span><span class="tag">Work email only</span></div>
+      <p class="catch"><b>The catch</b>One per person, and the page doesn&rsquo;t promise what happens in month 3.</p>
+      <a class="claim" href="https://replit.com/holiday-promo-2026" target="_blank" rel="noopener">Claim on Replit <span class="arrow">→</span></a>
+    </article>
+
+    <article class="card" data-tags="nocard soon" data-deadline="2026-12-31">
+      <div class="card-top"><span class="num">03</span><span class="deadline soon">Free until Dec 31</span></div>
+      <div><div class="provider">JetBrains Junie</div><h2>Free coding agent</h2></div>
+      <p class="get">Junie Lite model in the IDE, CLI, and GitHub/GitLab.</p>
+      <p class="who"><b>Who:</b> any JetBrains account.</p>
+      <div class="tags"><span class="tag good">No card</span><span class="tag">Everyone</span></div>
+      <p class="catch"><b>The catch</b>Only the Lite model is free — frontier models need credits or your own API key.</p>
+      <a class="claim" href="https://junie.jetbrains.com/" target="_blank" rel="noopener">Claim on JetBrains <span class="arrow">→</span></a>
+    </article>
+
+    <article class="card" data-tags="soon" data-deadline="2027-01-01">
+      <div class="card-top"><span class="num">04</span><span class="deadline soon">Ends Jan 1, 9am PT</span></div>
+      <div><div class="provider">Sybil</div><h2>Open models free in chat + API</h2></div>
+      <p class="get">Open models free in chat and an OpenAI-compatible API.</p>
+      <p class="who"><b>Who:</b> account holders; no eligibility restriction on the pricing page.</p>
+      <div class="tags"><span class="tag">Card: check at signup</span></div>
+      <p class="catch"><b>The catch</b>After Jan 1 there is no free plan at all. Free prompts may be stored; paid ones aren&rsquo;t. Experiments, not private work.</p>
+      <a class="claim" href="https://sybil.com/pricing" target="_blank" rel="noopener">Claim on Sybil <span class="arrow">→</span></a>
+    </article>
+
+    <article class="card" data-tags="paid soon" data-deadline="2027-01-02">
+      <div class="card-top"><span class="num">05</span><span class="deadline mid">Credits expire Jan 2</span></div>
+      <div><div class="provider">Perplexity</div><h2>$1,000 holiday credits</h2></div>
+      <p class="get">100,000 bonus credits for Computer tasks, plus two models free in Computer until Jan 31.</p>
+      <p class="who"><b>Who:</b> paying Pro/Max subscribers only. Free, trials and promo Pro excluded.</p>
+      <div class="tags"><span class="tag">Paid plan needed</span></div>
+      <p class="catch"><b>The catch</b>Credits work only from the Mac/Windows app or CLI, not web or mobile. Free models must be selected manually.</p>
+      <a class="claim" href="https://www.perplexity.ai/help-center/en/articles/13838041-how-credits-work" target="_blank" rel="noopener">Use them on Perplexity <span class="arrow">→</span></a>
+    </article>
+
+    <article class="card" data-tags="paid soon" data-deadline="2027-01-02">
+      <div class="card-top"><span class="num">06</span><span class="deadline mid">Ends Jan 2, 10am PT</span></div>
+      <div><div class="provider">OpenAI Skydive</div><h2>One free hour</h2></div>
+      <p class="get">1 free hour per week of Skydive, separate from Codex limits. Starting now means one hour total.</p>
+      <p class="who"><b>Who:</b> ChatGPT Plus outside EEA/UK/Switzerland, or Business Standard. Gradual rollout; Mac needs macOS 26+.</p>
+      <div class="tags"><span class="tag">Paid plan needed</span></div>
+      <p class="catch"><b>The catch</b>Access disappears Jan 2 even with minutes left.</p>
+      <a class="claim" href="https://help.openai.com/en/articles/20001753-skydive-holiday-promo" target="_blank" rel="noopener">Check on OpenAI <span class="arrow">→</span></a>
+    </article>
+
+    <article class="card" data-tags="soon" data-deadline="2027-01-02">
+      <div class="card-top"><span class="num">07</span><span class="deadline mid">Redeem by Jan 2</span></div>
+      <div><div class="provider">Render</div><h2>$15 in credits</h2></div>
+      <p class="get">$15 workspace credits with the code below.</p>
+      <p class="who"><b>Who:</b> new or free-tier workspaces, one redemption per person, limited total.</p>
+      <div class="tags"><span class="tag">Card required</span></div>
+      <div class="code-row">
+        <span class="code" id="code-render">GITPUSH2027</span>
+        <button class="copy" data-copy="GITPUSH2027" type="button">Copy</button>
+      </div>
+      <p class="catch"><b>The catch</b>Credits expire 2 months after activation; services keep billing your card after that unless you suspend or delete them.</p>
+      <a class="claim" href="https://render.com/blog/git-push-into-2027" target="_blank" rel="noopener">Claim on Render <span class="arrow">→</span></a>
+    </article>
+
+    <article class="card" data-tags="nocard paid" data-deadline="2027-01-03">
+      <div class="card-top"><span class="num">08</span><span class="deadline mid">Redeem by Jan 3</span></div>
+      <div><div class="provider">Devin</div><h2>$200 credit</h2></div>
+      <p class="get">$200 Devin Cloud credit for 30 days from redeem.</p>
+      <p class="who"><b>Who:</b> individual Free Devin accounts with a connected paid ChatGPT Go/Plus/Pro and GitHub. Claim only via app.devin.ai/chatgpt.</p>
+      <div class="tags"><span class="tag good">No card</span><span class="tag">Paid ChatGPT needed</span></div>
+      <p class="catch"><b>The catch</b>Credit covers machine time, not models — GPT usage comes from your ChatGPT plan. Availability limited.</p>
+      <a class="claim" href="https://docs.devin.ai/admin/billing/chatgpt" target="_blank" rel="noopener">Claim on Devin <span class="arrow">→</span></a>
+    </article>
+
+    <article class="card" data-tags="paid" data-deadline="2027-01-03">
+      <div class="card-top"><span class="num">09</span><span class="deadline mid">Until Jan 3, 4pm PT</span></div>
+      <div><div class="provider">Claude</div><h2>2x usage, automatic</h2></div>
+      <p class="get">Usage counts half toward 5-hour and weekly limits, including Claude Code. Nothing to claim.</p>
+      <p class="who"><b>Who:</b> Pro/Max/Ultra accounts created before Dec 21, 2026 (can subscribe during the offer), or eligible Team/Enterprise orgs.</p>
+      <div class="tags"><span class="tag">Paid plan needed</span></div>
+      <p class="catch"><b>The catch</b>Free and API excluded; Anthropic may close it to new subscribers early.</p>
+      <a class="claim" href="https://support.claude.com/en/articles/19096155-holiday-2026-usage-promotion" target="_blank" rel="noopener">Details on Claude <span class="arrow">→</span></a>
+    </article>
+
+    <article class="card" data-tags="" data-deadline="2027-01-07">
+      <div class="card-top"><span class="num">10</span><span class="deadline open">Free until Jan 7</span></div>
+      <div><div class="provider">Fireworks</div><h2>Free model training</h2></div>
+      <p class="get">Free SFT training on Inkling 2 Small or GLM-5.3-Flash.</p>
+      <p class="who"><b>Who:</b> not restricted on the page; needs Training SDK v1.2.44+.</p>
+      <div class="tags"><span class="tag">Card: not stated</span></div>
+      <p class="catch"><b>The catch</b>Training is free, inference of your adapter is paid per token.</p>
+      <a class="claim" href="https://fireworks.ai/blog/train-inkling-2-small-and-glm-5.3-flash-for-free" target="_blank" rel="noopener">Train on Fireworks <span class="arrow">→</span></a>
+    </article>
+
+    <article class="card" data-tags="nocard" data-deadline="">
+      <div class="card-top"><span class="num">11</span><span class="deadline open">90 days free</span></div>
+      <div><div class="provider">Gemini Express Mode</div><h2>90 days, no card</h2></div>
+      <p class="get">Gemini Studio, API access and a key for up to 90 days within express quotas.</p>
+      <p class="who"><b>Who:</b> new Google Cloud users with a @gmail.com account.</p>
+      <div class="tags"><span class="tag good">No card</span><span class="tag">Nothing auto-charges</span></div>
+      <p class="catch"><b>The catch</b>Lower quotas, no Gemini Live API. Without enabling billing by day 90, access simply stops.</p>
+      <a class="claim" href="https://docs.cloud.google.com/gemini/platform/models/start/express-mode" target="_blank" rel="noopener">Start on Google Cloud <span class="arrow">→</span></a>
+    </article>
+
+    <article class="card" data-tags="nocard student" data-deadline="">
+      <div class="card-top"><span class="num">12</span><span class="deadline open">Credits last 12 months</span></div>
+      <div><div class="provider">Codex for Students</div><h2>$100 in credits</h2></div>
+      <p class="get">2,500 ChatGPT credits ($100) for Codex, on top of plan limits. Works on Free/Go/Plus/Pro.</p>
+      <p class="who"><b>Who:</b> current students at degree-granting universities in the US/Canada, residing there; SheerID + university email.</p>
+      <div class="tags"><span class="tag good">No card</span><span class="tag">Students</span><span class="tag">Works on free plan</span></div>
+      <p class="catch"><b>The catch</b>One per student, credits expire 12 months after grant, and they are not API credits.</p>
+      <a class="claim" href="https://help.openai.com/en/articles/20001147-codex-credits-for-students-terms-of-service" target="_blank" rel="noopener">Claim on OpenAI <span class="arrow">→</span></a>
+    </article>
+
+  </main>
+  <p class="empty" id="empty">Nothing matches that filter.</p>
+
+  <section class="extras">
+    <h2>Also live</h2>
+    <p class="sub">Four more verified offers that didn&rsquo;t make the main list — longer windows, narrower eligibility.</p>
+    <div class="extra-list">
+      <a class="extra" href="https://kiro.dev/students/" target="_blank" rel="noopener">
+        <span class="body">
+          <span class="name">Kiro Students (AWS) — free year</span>
+          <span class="desc" style="display:block">1,000 credits/month for students 18+ at listed universities (121+ schools, 16 countries), SheerID, no card. Credits don&rsquo;t roll over.</span>
+        </span><span class="go">→</span>
+      </a>
+      <a class="extra" href="https://docs.github.com/en/copilot/how-tos/copilot-on-github/set-up-copilot/enable-copilot/set-up-for-students" target="_blank" rel="noopener">
+        <span class="body">
+          <span class="name">GitHub Copilot Student — free</span>
+          <span class="desc" style="display:block">Free for verified GitHub Education students, ongoing. Not the full Copilot Pro.</span>
+        </span><span class="go">→</span>
+      </a>
+      <a class="extra" href="https://www.perplexity.ai/hub/partnerships-hp-consumer" target="_blank" rel="noopener">
+        <span class="body">
+          <span class="name">Perplexity Pro free month — HP owners</span>
+          <span class="desc" style="display:block">Code PERPLEXITYHP in the Windows app on an eligible HP device, new subscribers, until Mar 31, 2027. Renews at full price.</span>
+        </span><span class="go">→</span>
+      </a>
+      <a class="extra" href="https://www.perplexity.ai/help-center/en/articles/12590157" target="_blank" rel="noopener">
+        <span class="body">
+          <span class="name">Perplexity Education Pro — $10/month</span>
+          <span class="desc" style="display:block">For verified students and educators, web checkout only.</span>
+        </span><span class="go">→</span>
+      </a>
+    </div>
+  </section>
+
+  <footer>
+    <p class="big">Half of these die in the next 5 days. The student ones are worth the most and take the longest to verify, so start there.</p>
+    <p>Verified on provider pages on Dec 29, 2026. Offers, deadlines and eligibility can change or close early — confirm the terms with the provider before you rely on one, and set a reminder before anything auto-renews.</p>
+  </footer>
+
+</div>
+<script>
+(function(){
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('.card'));
+  var count = document.getElementById('count');
+  var empty = document.getElementById('empty');
+
+  function apply(filter){
+    var shown = 0;
+    cards.forEach(function(card){
+      var tags = (card.getAttribute('data-tags') || '').split(' ');
+      var show = filter === 'all' || tags.indexOf(filter) !== -1;
+      card.hidden = !show;
+      if (show) shown++;
+    });
+    count.textContent = shown + ' of 12';
+    empty.classList.toggle('show', shown === 0);
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed', c === chip ? 'true' : 'false'); });
+      apply(chip.getAttribute('data-filter'));
+    });
+  });
+  apply('all');
+
+  document.querySelectorAll('[data-copy]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var text = btn.getAttribute('data-copy');
+      function done(){
+        btn.textContent = 'Copied';
+        setTimeout(function(){ btn.textContent = 'Copy'; }, 1600);
+      }
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).then(done, done);
+      } else {
+        var ta = document.createElement('textarea');
+        ta.value = text; document.body.appendChild(ta); ta.select();
+        try { document.execCommand('copy'); } catch(e) {}
+        document.body.removeChild(ta); done();
+      }
+    });
+  });
+})();
+</script>
+</body>
+</html>
